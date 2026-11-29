@@ -16,6 +16,7 @@ targets:
     sources:
       - path: ARLink
     info:
+    path: ARLink/Info.plist
       properties:
         CFBundleDisplayName: ARLink
         CFBundleShortVersionString: "1.0"
